@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm [Agbasianya Nzubechi Maryjane]! 👋
 
-<!--
-**ZubbyofAsia/ZubbyofAsia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend & Systems Engineer specializing in High-Performance Crypto Infrastructure.
 
-Here are some ideas to get you started:
+## 🛠️ What I am Building Right Now
+I am currently working through an intensive systems engineering path to build a high-scale, ultra-secure Peer-to-Peer (P2P) crypto exchange and custodial escrow system from scratch.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Active Technical Labs
+*   **[Systems & Web3 Labs](./systems-and-web3-labs)**: My master engineering laboratory featuring concurrent network servers, custom databases, and cryptographic signature modules.
+
+## 🧰 Tech Stack & Tools
+*   **Languages:** Go (Golang), TypeScript, Solidity
+*   **Systems:** TCP Networking, ACID Database Architecture, Redis Protocol (RESP)
+*   **Web3:** Public-Key Cryptography (ECDSA), Smart Contracts, Node Providers (Alchemy)
+
+📫 **Connect with me:** [magbasianya@gmail.com] / [https://www.linkedin.com/in/nzubechi-agbasianya-46571932a?]
