@@ -1,4 +1,4 @@
-# Hi there, I'm [Agbasianya Nzubechi Maryjane]! 👋
+# Hi there, I'm Agbasianya Nzubechi Maryjane! 👋
 
 Backend & Systems Engineer specializing in High-Performance Crypto Infrastructure.
 
